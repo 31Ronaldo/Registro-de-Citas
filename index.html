@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi registro </title>
+
+    <meta property="og:title" content="Citas Medicas" />
+    <meta property="og:description" content="registro de citas >UCLA-DCyT<" />
+    <meta property="og:image" content="https://mi-agenda-v01.vercel.app/resources/logo.png" />
+    <meta property="og:url" content="https://mi-agenda-v01.vercel.app" />
+    <meta property="og:type" content="website" />
+
+    <link rel="icon" type="image/png" href="./resources/favicon.jpg">
+    <link rel="stylesheet" href="styles.css?v251103-1750" />
+</head>
+
+<body>
+
+    <!-- Encabezado-->
+    <h3 class="title-center">REGISTRO DE CITAS</h3>
+
+    <!-- Contenedor para botones -->
+    <section id="registro" class="center-box">
+        <button id="registro_btAgregarPaciente" class="btn-large">Agregar Paciente</button>
+    </section>
+
+    <!-- Tabla-->
+    <section>
+        <h3>PACIENTES REGISTRADOS</h3>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Cédula</th>
+                        <th>Especialidad</th>
+                        <th>Pago Realizado</th>
+                    </tr>
+                </thead>
+                <tbody id="registro_divPacientes"></tbody>
+            </table>
+        </div>
+    </section>
+
+    <script type="module">
+        import Cl_index from "./dist/Cl_index.js";
+        new Cl_index()
+    </script>
+
+</body>
+</html>

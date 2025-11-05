@@ -1,0 +1,213 @@
+/* Paleta Oscura */
+:root {
+  --bg: #1b1c24;          /* Fondo principal */
+  --bg-card: #242631;     /* Tarjetas / secciones */
+  --bg-input: #2d2f3b;
+  --white: #ffffff;
+  --text: #e5e6ec;
+  --text-muted: #9a9bb3;
+  --primary: #8b6bff;       /* Morado elegante */
+  --primary-dark: #5a45d6;
+  --primary-light: #b6a4ff;
+  --border: #3a3d4a;
+  --shadow: 0 12px 30px rgba(0,0,0,0.45);
+  --success: #3ddf9a;
+  --error: #ff6b8a;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg);
+  font-family: "Inter", sans-serif;
+  color: var(--text);
+  padding: 30px;
+}
+
+/* Contenedor principal */
+.container {
+  max-width: 1000px;
+  margin: auto;
+  background: var(--bg-card);
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+}
+
+/* Títulos */
+h1, h2, h3 {
+  font-weight: 600;
+  text-align: center;
+  color: var(--primary-light);
+  margin-bottom: 20px;
+}
+
+h3 {
+  background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+  color: white;
+  padding: 14px;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+
+/* Tarjetas / secciones */
+section {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  padding: 25px;
+  border-radius: 14px;
+  margin-bottom: 25px;
+  transition: 0.35s ease;
+}
+
+section:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(0,0,0,0.55);
+  border-color: var(--primary-light);
+}
+
+/* Formularios */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Labels */
+label {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+/* Inputs */
+input, select, textarea {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--bg-input);
+  color: var(--text);
+  font-size: 14px;
+  transition: .25s;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 10px rgba(139,107,255,.4);
+  outline: none;
+  transform: scale(1.02);
+}
+
+/* Botones */
+/* Contenedor que centra el botón */
+.center-box {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+/* Nuevo estilo de botón diferenciado del título */
+button {
+  background: transparent;
+  border: 2px solid var(--primary);
+  padding: 12px 28px;
+  font-size: 15px;
+  color: var(--primary-light);
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.35s ease;
+  box-shadow: 0 0 10px rgba(139,107,255,0.15);
+}
+
+/* Hover efecto elegante */
+button:hover {
+  background: var(--primary);
+  color: white;
+  box-shadow: 0 0 18px rgba(139,107,255,0.55);
+  transform: translateY(-2px);
+}
+
+/* Estilo del título (se mantiene protagonista) */
+h3 {
+  background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+  color: white;
+  padding: 14px;
+  border-radius: 12px;
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 600;
+  box-shadow: var(--shadow);
+}
+
+.title-center {
+  width: 100%;
+  text-align: center;
+}
+
+/* Tabla */
+.table-container {
+  overflow-x: auto;
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--bg-card);
+  min-width: 600px;
+  color: var(--text);
+}
+
+th, td {
+  padding: 14px;
+  border-bottom: 1px solid var(--border);
+  text-align: center;
+}
+
+th {
+  background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+  color: white;
+  letter-spacing: .6px;
+}
+
+tr:nth-child(even) {
+  background: #2a2c36;
+}
+
+tr:hover {
+  background: #3a3d49;
+}
+
+/* Mensajes / info */
+.info {
+  background: rgba(139, 107, 255, 0.08);
+  padding: 14px;
+  border-left: 4px solid var(--primary);
+  border-radius: 8px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  button {
+    width: 100%;
+  }
+}
